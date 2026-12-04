@@ -27,7 +27,7 @@ Filters combine with AND, and a filter with several values matches any of them. 
 
 DOI: [10.5281/zenodo.24825654](https://doi.org/10.5281/zenodo.24825654)
 
-The sample covers 65 agencies, 3,104 incumbents, 358 NAICS codes and 55 state and territory codes, with $251.01B of potential value between them. It is drawn from the full list of [48,427 federal contracts over $1M expiring in 2027](https://specstream.ai/data/expiring-contracts/window/2027-expirations/over-1m), which holds $1,568.58B of potential value across 14,169 incumbents.
+The sample covers 65 agencies, 3,094 incumbents, 331 NAICS codes and 55 state and territory codes, with $251.67B of potential value between them. It is drawn from the full list of [48,427 federal contracts over $1M expiring in 2027](https://specstream.ai/data/expiring-contracts/window/2027-expirations/over-1m), which holds $1,568.58B of potential value across 14,169 incumbents.
 
 ## Files
 
@@ -65,7 +65,7 @@ Rows whose incumbent reads as one person, or whose description names a contact, 
 
 Agency shares in this file are therefore not the shares of the full list. In the full list of 48,427: Department of Defense 23,080, Veterans Affairs 4,684, Health and Human Services 3,095, Homeland Security 3,047, GSA 1,633, Transportation 1,538, Justice 1,417, State 1,312, Interior 1,284, Commerce 1,135, NASA 809 and Energy 647.
 
-In the sample, 2,812 rows are small business awards and 2,188 are not. September 2027 holds the most end dates (1,094 rows), at the close of the federal fiscal year. The commonest NAICS codes are 541519 Other Computer Related Services (565), 541330 Engineering Services (387) and 541715 Research and Development (317). Virginia (892), DC (728) and Maryland (485) lead the places of performance.
+In the sample, 2,799 rows are small business awards and 2,201 are not. September 2027 holds the most end dates (1,157 rows), at the close of the federal fiscal year. The commonest NAICS codes are 541519 Other Computer Related Services (556), 541330 Engineering Services (431) and 541715 Research and Development (348). Virginia (847), DC (761) and Maryland (529) lead the places of performance.
 
 ## Checks
 
